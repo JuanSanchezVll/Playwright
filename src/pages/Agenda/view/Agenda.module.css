@@ -1,0 +1,63 @@
+.pagina {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 32px 16px 64px;
+}
+
+.topo {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.topo h1 {
+  font-size: 34px;
+}
+
+.data {
+  margin: 4px 0 0;
+  color: var(--cor-texto-suave);
+  text-transform: capitalize;
+}
+
+.novo {
+  border: none;
+  background: var(--cor-destaque);
+  color: #fff;
+  border-radius: 999px;
+  height: 44px;
+  padding: 0 22px;
+  font-weight: 600;
+}
+
+.novo:hover {
+  filter: brightness(0.95);
+}
+
+.barra {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 24px 0 16px;
+}
+
+.total {
+  color: var(--cor-texto-suave);
+  font-size: 14px;
+}
+
+.lista {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.vazio {
+  color: var(--cor-texto-suave);
+  text-align: center;
+  padding: 40px 0;
+}

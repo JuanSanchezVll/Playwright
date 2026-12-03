@@ -1,0 +1,29 @@
+.seletor {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.seta,
+.hoje {
+  border: 1px solid var(--cor-borda);
+  background: var(--cor-superficie);
+  border-radius: 8px;
+  height: 38px;
+  padding: 0 12px;
+  color: var(--cor-texto);
+}
+
+.seta:hover,
+.hoje:hover {
+  border-color: var(--cor-primaria);
+  color: var(--cor-primaria);
+}
+
+.campo {
+  border: 1px solid var(--cor-borda);
+  border-radius: 8px;
+  height: 38px;
+  padding: 0 10px;
+  background: var(--cor-superficie);
+}

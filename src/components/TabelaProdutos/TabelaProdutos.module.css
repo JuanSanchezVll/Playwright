@@ -1,0 +1,56 @@
+.tabela {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--cor-superficie);
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio);
+  overflow: hidden;
+}
+
+.tabela th {
+  text-align: left;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--cor-texto-suave);
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--cor-borda);
+}
+
+.tabela td {
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--cor-borda);
+}
+
+.tabela tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.selecionado {
+  background: #f8eff4;
+}
+
+.suave {
+  color: var(--cor-texto-suave);
+}
+
+.baixo {
+  color: var(--cor-alerta);
+  font-weight: 600;
+}
+
+.direita {
+  text-align: right;
+}
+
+.editar {
+  border: 1px solid var(--cor-borda);
+  background: transparent;
+  border-radius: 8px;
+  padding: 4px 12px;
+  color: var(--cor-primaria);
+  font-weight: 500;
+}
+
+.editar:hover {
+  border-color: var(--cor-primaria);
+}

@@ -1,0 +1,49 @@
+.card {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background: var(--cor-superficie);
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio);
+  padding: 16px 20px;
+}
+
+.hora {
+  font-family: var(--fonte-titulo);
+  font-size: 20px;
+  color: var(--cor-primaria);
+  min-width: 64px;
+}
+
+.info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.servico {
+  color: var(--cor-texto-suave);
+  font-size: 14px;
+}
+
+.status {
+  font-size: 13px;
+  font-weight: 500;
+  padding: 4px 12px;
+  border-radius: 999px;
+}
+
+.agendado {
+  background: #f3e8ef;
+  color: var(--cor-primaria);
+}
+
+.concluido {
+  background: #e6efe8;
+  color: var(--cor-sucesso);
+}
+
+.cancelado {
+  background: #f6e4e1;
+  color: var(--cor-alerta);
+}

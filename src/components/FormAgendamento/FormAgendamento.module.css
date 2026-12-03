@@ -1,0 +1,72 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  flex: 1;
+}
+
+.campo input,
+.campo select {
+  border: 1px solid var(--cor-borda);
+  border-radius: 8px;
+  height: 40px;
+  padding: 0 10px;
+  font-weight: 400;
+  background: var(--cor-superficie);
+}
+
+.campo input:focus,
+.campo select:focus {
+  outline: 2px solid var(--cor-primaria);
+  outline-offset: -1px;
+}
+
+.linha {
+  display: flex;
+  gap: 12px;
+}
+
+.erro {
+  margin: 0;
+  color: var(--cor-alerta);
+  font-size: 14px;
+}
+
+.acoes {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+.primario,
+.secundario {
+  border-radius: 8px;
+  height: 40px;
+  padding: 0 18px;
+  font-weight: 500;
+}
+
+.primario {
+  border: none;
+  background: var(--cor-primaria);
+  color: #fff;
+}
+
+.primario:hover {
+  background: var(--cor-primaria-escura);
+}
+
+.secundario {
+  border: 1px solid var(--cor-borda);
+  background: transparent;
+  color: var(--cor-texto);
+}

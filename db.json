@@ -1,0 +1,212 @@
+{
+  "servicos": [
+    {
+      "id": 1,
+      "nome": "Corte feminino",
+      "duracao": 60,
+      "preco": 90
+    },
+    {
+      "id": 2,
+      "nome": "Corte masculino",
+      "duracao": 30,
+      "preco": 45
+    },
+    {
+      "id": 3,
+      "nome": "Escova",
+      "duracao": 45,
+      "preco": 60
+    },
+    {
+      "id": 4,
+      "nome": "Manicure",
+      "duracao": 40,
+      "preco": 35
+    },
+    {
+      "id": 5,
+      "nome": "Coloração",
+      "duracao": 120,
+      "preco": 180
+    },
+    {
+      "id": 6,
+      "nome": "Barba",
+      "duracao": 30,
+      "preco": 40
+    }
+  ],
+  "agendamentos": [
+    {
+      "id": 1,
+      "cliente": "Ana Souza",
+      "servicoId": 1,
+      "data": "2026-11-04",
+      "hora": "09:00",
+      "status": "agendado"
+    },
+    {
+      "id": 2,
+      "cliente": "Carlos Lima",
+      "servicoId": 2,
+      "data": "2026-11-04",
+      "hora": "10:00",
+      "status": "agendado"
+    },
+    {
+      "id": 3,
+      "cliente": "Fernanda Dias",
+      "servicoId": 5,
+      "data": "2026-11-04",
+      "hora": "13:30",
+      "status": "agendado"
+    },
+    {
+      "id": 4,
+      "cliente": "Rafael Costa",
+      "servicoId": 6,
+      "data": "2026-11-04",
+      "hora": "16:00",
+      "status": "agendado"
+    },
+    {
+      "id": 5,
+      "cliente": "Beatriz Melo",
+      "servicoId": 3,
+      "data": "2026-11-05",
+      "hora": "10:30",
+      "status": "agendado"
+    },
+    {
+      "id": 6,
+      "cliente": "Diego Martins",
+      "servicoId": 2,
+      "data": "2026-11-05",
+      "hora": "14:00",
+      "status": "agendado"
+    },
+    {
+      "id": 7,
+      "cliente": "Patrícia Gomes",
+      "servicoId": 5,
+      "data": "2026-11-06",
+      "hora": "09:30",
+      "status": "agendado"
+    },
+    {
+      "id": 8,
+      "cliente": "Thiago Rocha",
+      "servicoId": 2,
+      "data": "2026-11-06",
+      "hora": "11:00",
+      "status": "agendado"
+    },
+    {
+      "id": 9,
+      "cliente": "Camila Nunes",
+      "servicoId": 4,
+      "data": "2026-11-06",
+      "hora": "17:00",
+      "status": "agendado"
+    },
+    {
+      "id": 10,
+      "cliente": "Gustavo Reis",
+      "servicoId": 6,
+      "data": "2026-11-07",
+      "hora": "12:00",
+      "status": "agendado"
+    },
+    {
+      "id": 11,
+      "cliente": "Marina Alves",
+      "servicoId": 1,
+      "data": "2026-11-03",
+      "hora": "09:00",
+      "status": "concluido"
+    },
+    {
+      "id": 12,
+      "cliente": "João Pedro",
+      "servicoId": 6,
+      "data": "2026-11-03",
+      "hora": "11:30",
+      "status": "concluido"
+    },
+    {
+      "id": 13,
+      "cliente": "Luíza Ramos",
+      "servicoId": 4,
+      "data": "2026-11-03",
+      "hora": "15:00",
+      "status": "cancelado"
+    },
+    {
+      "cliente": "Juan",
+      "servicoId": 2,
+      "data": "2026-11-12",
+      "hora": "22:00",
+      "status": "agendado",
+      "id": 14
+    }
+  ],
+  "produtos": [
+    {
+      "id": 1,
+      "nome": "Shampoo hidratante 300ml",
+      "categoria": "Cabelo",
+      "preco": 42.9,
+      "quantidade": 12
+    },
+    {
+      "id": 2,
+      "nome": "Condicionador reparador 300ml",
+      "categoria": "Cabelo",
+      "preco": 45.9,
+      "quantidade": 8
+    },
+    {
+      "id": 3,
+      "nome": "Pomada modeladora",
+      "categoria": "Barba",
+      "preco": 34.5,
+      "quantidade": 3
+    },
+    {
+      "id": 4,
+      "nome": "Óleo para barba",
+      "categoria": "Barba",
+      "preco": 39,
+      "quantidade": 6
+    },
+    {
+      "id": 5,
+      "nome": "Esmalte vermelho clássico",
+      "categoria": "Unhas",
+      "preco": 9.9,
+      "quantidade": 25
+    },
+    {
+      "id": 6,
+      "nome": "Base fortalecedora",
+      "categoria": "Unhas",
+      "preco": 14.9,
+      "quantidade": 2
+    },
+    {
+      "id": 7,
+      "nome": "Máscara capilar 250g",
+      "categoria": "Cabelo",
+      "preco": 58,
+      "quantidade": 5
+    },
+    {
+      "nome": "Teste-Gui",
+      "categoria": "Barba",
+      "preco": 100,
+      "quantidade": 1,
+      "id": 8
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+.painel {
+  background: var(--cor-superficie);
+  border: 1px solid var(--cor-borda);
+  border-top: 4px solid var(--cor-destaque);
+  border-radius: var(--raio);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-self: start;
+}
+
+.rotulo {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--cor-destaque);
+  font-weight: 600;
+}
+
+.painel h3 {
+  font-size: 20px;
+  margin-top: 4px;
+}
+
+.categoria {
+  color: var(--cor-texto-suave);
+  font-size: 14px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 18px;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.campo input {
+  border: 1px solid var(--cor-borda);
+  border-radius: 8px;
+  height: 40px;
+  padding: 0 10px;
+  font-weight: 400;
+}
+
+.acoes {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+}
+
+.primario,
+.secundario {
+  border-radius: 8px;
+  height: 40px;
+  padding: 0 18px;
+  font-weight: 500;
+}
+
+.primario {
+  border: none;
+  background: var(--cor-primaria);
+  color: #fff;
+}
+
+.secundario {
+  border: 1px solid var(--cor-borda);
+  background: transparent;
+}

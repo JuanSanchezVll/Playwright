@@ -1,0 +1,66 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e5]: Studio
+      - navigation [ref=e6]:
+        - button "Agenda" [ref=e7] [cursor=pointer]
+        - button "Produtos" [ref=e8] [cursor=pointer]
+  - main [ref=e9]:
+    - generic [ref=e25]:
+      - generic [ref=e26]:
+        - heading "Produtos" [level=1] [ref=e27]
+        - generic [ref=e28]: 2 produto(s) cadastrado(s)
+      - generic [ref=e29]:
+        - generic [ref=e30]:
+          - generic [ref=e31]: Buscar
+          - searchbox "Buscar" [active] [ref=e32]
+        - generic [ref=e33]:
+          - generic [ref=e34]: Categoria
+          - combobox "Categoria" [ref=e35]:
+            - option "Todas"
+            - option "Barba"
+            - option "Cabelo"
+            - option "Unhas" [selected]
+        - button "Limpar filtros" [ref=e122] [cursor=pointer]
+      - generic [ref=e36]:
+        - heading "Novo produto" [level=3] [ref=e37]
+        - generic [ref=e38]:
+          - generic [ref=e39]:
+            - text: Nome
+            - textbox "Nome" [ref=e40]
+          - generic [ref=e41]:
+            - text: Categoria
+            - combobox "Categoria" [ref=e42]:
+              - option "Cabelo" [selected]
+              - option "Barba"
+              - option "Unhas"
+          - generic [ref=e43]:
+            - text: Preço (R$)
+            - spinbutton "Preço (R$)" [ref=e44]
+          - generic [ref=e45]:
+            - text: Quantidade
+            - spinbutton "Quantidade" [ref=e46]
+          - button "Cadastrar" [ref=e47] [cursor=pointer]
+      - table [ref=e49]:
+        - rowgroup [ref=e50]:
+          - row [ref=e51]:
+            - columnheader "Produto" [ref=e52]
+            - columnheader "Categoria" [ref=e53]
+            - columnheader "Preço" [ref=e54]
+            - columnheader "Estoque" [ref=e55]
+            - columnheader [ref=e56]
+        - rowgroup [ref=e57]:
+          - row [ref=e123]:
+            - cell "Esmalte vermelho clássico" [ref=e124]
+            - cell "Unhas" [ref=e125]
+            - cell "R$ 9,90" [ref=e126]
+            - cell "25 un." [ref=e127]
+            - cell [ref=e129]:
+              - button "Editar" [ref=e130] [cursor=pointer]
+          - row [ref=e131]:
+            - cell "Base fortalecedora" [ref=e132]
+            - cell "Unhas" [ref=e133]
+            - cell "R$ 14,90" [ref=e134]
+            - cell "2 un." [ref=e135]
+            - cell [ref=e137]:
+              - button "Editar" [ref=e138] [cursor=pointer]

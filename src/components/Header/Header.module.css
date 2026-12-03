@@ -1,0 +1,45 @@
+.header {
+  background: var(--cor-primaria);
+  color: #fff;
+}
+
+.conteudo {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 0 16px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-family: var(--fonte-titulo);
+  font-size: 24px;
+  letter-spacing: 0.02em;
+}
+
+.abas {
+  display: flex;
+  gap: 4px;
+}
+
+.aba,
+.abaAtiva {
+  border: none;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.75);
+  padding: 8px 16px;
+  border-radius: 999px;
+  font-weight: 500;
+}
+
+.aba:hover {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.abaAtiva {
+  background: #fff;
+  color: var(--cor-primaria);
+}

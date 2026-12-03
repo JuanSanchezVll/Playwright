@@ -1,0 +1,107 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e5]: Studio
+      - navigation [ref=e6]:
+        - button "Agenda" [ref=e7] [cursor=pointer]
+        - button "Produtos" [active] [ref=e8] [cursor=pointer]
+  - main [ref=e9]:
+    - generic [ref=e25]:
+      - generic [ref=e26]:
+        - heading "Produtos" [level=1] [ref=e27]
+        - generic [ref=e28]: 8 produto(s) cadastrado(s)
+      - generic [ref=e29]:
+        - generic [ref=e30]:
+          - generic [ref=e31]: Buscar
+          - searchbox "Buscar" [ref=e32]
+        - generic [ref=e33]:
+          - generic [ref=e34]: Categoria
+          - combobox "Categoria" [ref=e35]:
+            - option "Todas" [selected]
+            - option "Barba"
+            - option "Cabelo"
+            - option "Unhas"
+      - generic [ref=e36]:
+        - heading "Novo produto" [level=3] [ref=e37]
+        - generic [ref=e38]:
+          - generic [ref=e39]:
+            - text: Nome
+            - textbox "Nome" [ref=e40]
+          - generic [ref=e41]:
+            - text: Categoria
+            - combobox "Categoria" [ref=e42]:
+              - option "Cabelo" [selected]
+              - option "Barba"
+              - option "Unhas"
+          - generic [ref=e43]:
+            - text: Preço (R$)
+            - spinbutton "Preço (R$)" [ref=e44]
+          - generic [ref=e45]:
+            - text: Quantidade
+            - spinbutton "Quantidade" [ref=e46]
+          - button "Cadastrar" [ref=e47] [cursor=pointer]
+      - table [ref=e49]:
+        - rowgroup [ref=e50]:
+          - row [ref=e51]:
+            - columnheader "Produto" [ref=e52]
+            - columnheader "Categoria" [ref=e53]
+            - columnheader "Preço" [ref=e54]
+            - columnheader "Estoque" [ref=e55]
+            - columnheader [ref=e56]
+        - rowgroup [ref=e57]:
+          - row [ref=e58]:
+            - cell "Shampoo hidratante 300ml" [ref=e59]
+            - cell "Cabelo" [ref=e60]
+            - cell "R$ 42,90" [ref=e61]
+            - cell "12 un." [ref=e62]
+            - cell [ref=e64]:
+              - button "Editar" [ref=e65] [cursor=pointer]
+          - row [ref=e66]:
+            - cell "Condicionador reparador 300ml" [ref=e67]
+            - cell "Cabelo" [ref=e68]
+            - cell "R$ 45,90" [ref=e69]
+            - cell "8 un." [ref=e70]
+            - cell [ref=e72]:
+              - button "Editar" [ref=e73] [cursor=pointer]
+          - row [ref=e74]:
+            - cell "Pomada modeladora" [ref=e75]
+            - cell "Barba" [ref=e76]
+            - cell "R$ 34,50" [ref=e77]
+            - cell "3 un." [ref=e78]
+            - cell [ref=e80]:
+              - button "Editar" [ref=e81] [cursor=pointer]
+          - row [ref=e82]:
+            - cell "Óleo para barba" [ref=e83]
+            - cell "Barba" [ref=e84]
+            - cell "R$ 39,00" [ref=e85]
+            - cell "6 un." [ref=e86]
+            - cell [ref=e88]:
+              - button "Editar" [ref=e89] [cursor=pointer]
+          - row [ref=e90]:
+            - cell "Esmalte vermelho clássico" [ref=e91]
+            - cell "Unhas" [ref=e92]
+            - cell "R$ 9,90" [ref=e93]
+            - cell "25 un." [ref=e94]
+            - cell [ref=e96]:
+              - button "Editar" [ref=e97] [cursor=pointer]
+          - row [ref=e98]:
+            - cell "Base fortalecedora" [ref=e99]
+            - cell "Unhas" [ref=e100]
+            - cell "R$ 14,90" [ref=e101]
+            - cell "2 un." [ref=e102]
+            - cell [ref=e104]:
+              - button "Editar" [ref=e105] [cursor=pointer]
+          - row [ref=e106]:
+            - cell "Máscara capilar 250g" [ref=e107]
+            - cell "Cabelo" [ref=e108]
+            - cell "R$ 58,00" [ref=e109]
+            - cell "5 un." [ref=e110]
+            - cell [ref=e112]:
+              - button "Editar" [ref=e113] [cursor=pointer]
+          - row [ref=e114]:
+            - cell "Teste-Gui" [ref=e115]
+            - cell "Barba" [ref=e116]
+            - cell "R$ 100,00" [ref=e117]
+            - cell "1 un." [ref=e118]
+            - cell [ref=e120]:
+              - button "Editar" [ref=e121] [cursor=pointer]

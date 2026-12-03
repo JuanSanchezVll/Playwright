@@ -1,0 +1,55 @@
+.form {
+  background: var(--cor-superficie);
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio);
+  padding: 20px;
+}
+
+.form h3 {
+  font-size: 18px;
+  margin-bottom: 14px;
+}
+
+.campos {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 12px;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  flex: 1 1 120px;
+}
+
+.largo {
+  flex: 2 1 220px;
+}
+
+.campo input,
+.campo select {
+  border: 1px solid var(--cor-borda);
+  border-radius: 8px;
+  height: 40px;
+  padding: 0 10px;
+  font-weight: 400;
+  background: var(--cor-superficie);
+}
+
+.botao {
+  border: none;
+  background: var(--cor-primaria);
+  color: #fff;
+  border-radius: 8px;
+  height: 40px;
+  padding: 0 20px;
+  font-weight: 500;
+}
+
+.botao:hover {
+  background: var(--cor-primaria-escura);
+}
